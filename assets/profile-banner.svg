@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Nguyen Minh Trien — software engineer</title>
+<desc id="desc">A navy and teal engineering-themed banner showing API, queue and data flow.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1628"/><stop offset="1" stop-color="#142D42"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9BD7E8" stroke-opacity=".065" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+<rect x="36" y="35" width="1128" height="210" rx="10" fill="none" stroke="#385568" stroke-opacity=".6"/>
+<rect x="56" y="66" width="5" height="148" rx="2.5" fill="url(#accent)"/>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+  <text x="80" y="91" font-size="19" font-weight="650" letter-spacing="2.1" fill="#68E1D2">SOFTWARE ENGINEER</text>
+  <text x="78" y="151" font-size="47" font-weight="700" letter-spacing="-1.4" fill="#F8FAFC">Nguyen Minh Trien</text>
+  <text x="80" y="187" font-size="23" fill="#BFDBE7">Backend engineering · API &amp; system integration</text>
+  <text x="80" y="217" font-size="16" letter-spacing=".4" fill="#8BA5BC">Ho Chi Minh City, Vietnam</text>
+  <g transform="translate(814 60)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="310" height="160" rx="12" fill="#0A1726" stroke="#3B667A"/>
+    <path d="M25 34H285" stroke="#274354"/>
+    <circle cx="22" cy="19" r="4" fill="#2DD4BF"/>
+    <circle cx="36" cy="19" r="4" fill="#47718A"/>
+    <circle cx="50" cy="19" r="4" fill="#47718A"/>
+    <text x="283" y="23" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#A9CAD9">SYSTEM FLOW</text>
+    <g fill="#132C3B" stroke="#376777" stroke-width="1.5">
+      <rect x="18" y="62" width="78" height="54" rx="8"/>
+      <rect x="116" y="62" width="78" height="54" rx="8"/>
+      <rect x="214" y="62" width="78" height="54" rx="8"/>
+    </g>
+    <g stroke="#2DD4BF" stroke-width="2" fill="none">
+      <path d="M96 89h20m-7-5 7 5-7 5M194 89h20m-7-5 7 5-7 5"/>
+      <path d="m40 76-7 7 7 7m34-14 7 7-7 7M57 73l-7 20"/>
+      <path d="M130 76h50M130 84h50M130 92h30"/>
+      <ellipse cx="253" cy="77" rx="21" ry="7"/><path d="M232 77v13c0 9 42 9 42 0V77M232 84c0 9 42 9 42 0"/>
+    </g>
+    <g fill="#DCECF5" font-size="12" font-weight="650" text-anchor="middle">
+      <text x="57" y="107">API</text><text x="155" y="107">QUEUE</text><text x="253" y="107">DATA</text>
+    </g>
+    <path d="M20 137h270" stroke="#274354"/>
+    <text x="155" y="149" text-anchor="middle" font-size="10" letter-spacing="1.5" fill="#8BA5BC">RELIABILITY · PERFORMANCE · DELIVERY</text>
+  </g>
+</g>
+</svg>
