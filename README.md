@@ -1,52 +1,59 @@
-# Hi, I'm Nguyen Minh Trien 👋
+![Nguyen Minh Trien — Software Engineer | Backend engineering and API integration](./assets/profile-banner.svg)
 
-**PHP Backend Engineer** based in Ho Chi Minh City, Vietnam.
+<div align="center">
 
-I build backend systems for business platforms, e-commerce workflows, internal tools, and ERP-integrated applications. My focus is writing maintainable APIs, designing reliable data flows, and solving production issues with practical trade-offs.
+**PHP / Laravel · backend systems · integrations · applied AI**
 
-## What I work with
+[LinkedIn](https://www.linkedin.com/in/trien-developer) · [Email](mailto:anhtrienpq123@gmail.com) · [Featured project](https://github.com/trienpq123/keyloop-the-unified-service-scheduler/tree/main/keyloop-service-schedule)
 
-* **Backend:** PHP 8, Laravel, FuelPHP, REST APIs, Webhooks
-* **Database:** MySQL, PostgreSQL, Database Design, ERD, Indexing, Query Optimization
-* **Async Processing:** Redis, Queues, Workers, Cron Jobs
-* **Infrastructure:** Docker, Docker Compose, Linux, Nginx, Apache
-* **Delivery:** Git, GitLab CI/CD
-* **Integration:** ERP synchronization, payment flows, file processing, external APIs
+</div>
 
-## Things I care about
+## About me
 
-* Clear business rules and predictable system behavior
-* Database consistency and safe transaction boundaries
-* Idempotency for webhooks, jobs, and external integrations
-* Observability: useful logs, error context, and debuggable production issues
-* Performance improvements based on measurement, not guesswork
-* Maintaining backward compatibility when evolving APIs
+I'm Triển (Tyler), a Vietnam-based software engineer with **over 4 years of software development experience**. I build and maintain business applications, e-commerce systems, and integrations that connect software to real operational workflows.
 
-## Selected Experience
+I care about understanding the business problem first, keeping the solution as simple as possible, and making it reliable in production.
 
-### B2B Printing & ERP Integration Platform
+| **4+ years** | **3s → 500ms** | **4-person team** |
+|:---:|:---:|:---:|
+| Software development | Product-search response time | Backend sub-lead experience |
 
-Built and maintained backend workflows for a B2B printing platform with order management, product/template configuration, grouped orders, payment flows, ERP synchronization, shipping updates, and file-processing workflows.
+## Selected engineering work
 
-Key contributions:
+These are anonymized examples from professional projects; client code is not published here.
 
-* Designed and implemented REST APIs for order, cart, template, and product flows.
-* Built scheduled ERP synchronization for order status and tracking information.
-* Implemented Redis queues and workers for asynchronous processing.
-* Investigated and fixed production issues across ordering, pricing, option mapping, and external integrations.
-* Improved data access patterns through query optimization and database indexing.
-* Set up Docker-based local environments and GitLab CI/CD deployment workflows.
+| Focus | Contribution & outcome |
+|---|---|
+| **Performance engineering** | Reduced e-commerce product-search response time from **3 seconds to 500 ms** (~83%) using MySQL full-text search and Redis caching. |
+| **Enterprise integrations** | Developed authenticated APIs and webhooks to connect ordering workflows with Oracle ERP, using background jobs and scheduled reconciliation to keep production and shipment status in sync. |
+| **SaaS, payments & rewards** | Maintained recurring subscription and cancellation workflows for a connected-device platform; worked on mileage credits, voucher issuance, failure recovery, and signed API/webhook design. |
+| **Applied AI** | Integrated Gemini into a recruitment system for CV screening, alongside scheduling and evaluation workflows. Used ChatGPT to clarify requirements and map API/data flows. My Laravel practice project documents role-specific AI-agent rules for Claude Code, scoped changes and review. |
 
-## Currently learning
+## Featured public project
 
-* System design and architecture trade-offs
-* Domain-Driven Design fundamentals
-* Distributed system patterns: idempotency, retry, eventual consistency
-* Testing strategy for Laravel applications
-* Performance profiling and production observability
+### [Service Appointment Scheduler](https://github.com/trienpq123/keyloop-the-unified-service-scheduler/tree/main/keyloop-service-schedule)
 
-## Contact
+A personal technical assessment demonstrating a booking backend in **Laravel**, **PostgreSQL** and **Docker**. It allocates an available technician and service bay without overlapping appointments.
 
-* LinkedIn: https://www.linkedin.com/in/trien-developer
-* Email: anhtrienpq123@gmail.com
-* Location: Ho Chi Minh City, Vietnam
+- Transaction boundaries, PostgreSQL locking and overlap prevention.
+- Idempotent booking requests, retry and changed-payload handling.
+- OpenAPI documentation, correlation IDs and feature tests.
+
+[Source & setup instructions](https://github.com/trienpq123/keyloop-the-unified-service-scheduler/tree/main/keyloop-service-schedule) · [System design](https://github.com/trienpq123/keyloop-the-unified-service-scheduler/blob/main/docs/system_design.md)
+
+## Technical toolkit
+
+| Area | Tools & practices |
+|---|---|
+| **Backend** | PHP, Laravel, FuelPHP, REST APIs, webhooks, WordPress |
+| **Data & performance** | MySQL, PostgreSQL, Oracle integration, Redis, indexing, full-text search |
+| **Async workflows** | Queues, workers, scheduled jobs, retries, reconciliation |
+| **Delivery** | Docker, Docker Compose, Git, GitLab CI/CD, Linux, Nginx, AWS S3 |
+| **Quality & security** | PHPUnit, OpenAPI, API authentication, signature verification, transaction safety |
+| **Applied AI & expanding stack** | Gemini API integration; ChatGPT, Codex and Claude Code workflows; currently expanding Python, TypeScript and system design |
+
+## Let's connect
+
+Open to software engineering, backend and platform-integration opportunities, and well-scoped freelance projects.
+
+**Ho Chi Minh City, Vietnam** · [LinkedIn](https://www.linkedin.com/in/trien-developer) · [Email me](mailto:anhtrienpq123@gmail.com)
